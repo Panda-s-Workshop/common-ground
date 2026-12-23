@@ -1,0 +1,11 @@
+{
+  "mod": "eldritch_end",
+  "mappings": {
+    "eldritch_end:hasturian_wastes": [
+      "minecraft:end_midlands"
+    ],
+    "eldritch_end:primordial_abyss": [
+      "minecraft:end_highlands"
+    ]
+  }
+}

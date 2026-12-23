@@ -1,0 +1,65 @@
+{
+  "mod": "terrestria",
+  "mappings": {
+    "terrestria:caldera": [
+      "minecraft:snowy_slopes"
+    ],
+    "terrestria:canyon": [
+      "minecraft:badlands"
+    ],
+    "terrestria:cypress_forest": [
+      "minecraft:forest"
+    ],
+    "terrestria:cypress_swamp": [
+      "minecraft:swamp"
+    ],
+    "terrestria:dense_woodlands": [
+      "minecraft:forest"
+    ],
+    "terrestria:dunes": [
+      "minecraft:desert"
+    ],
+    "terrestria:hemlock_rainforest": [
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "terrestria:hemlock_treeline": [
+      "minecraft:taiga"
+    ],
+    "terrestria:japanese_maple_forest": [
+      "minecraft:forest"
+    ],
+    "terrestria:lush_desert": [
+      "minecraft:desert"
+    ],
+    "terrestria:lush_redwood_forest": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "terrestria:oasis": [
+      "minecraft:desert"
+    ],
+    "terrestria:outback": [
+      "minecraft:savanna"
+    ],
+    "terrestria:rainbow_rainforest": [
+      "minecraft:jungle"
+    ],
+    "terrestria:redwood_forest": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "terrestria:sakura_forest": [
+      "minecraft:cherry_grove"
+    ],
+    "terrestria:snowy_hemlock_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "terrestria:snowy_hemlock_treeline": [
+      "minecraft:snowy_taiga"
+    ],
+    "terrestria:volcanic_island": [
+      "minecraft:beach"
+    ],
+    "terrestria:windswept_redwood_forest": [
+      "minecraft:old_growth_pine_taiga"
+    ]
+  }
+}

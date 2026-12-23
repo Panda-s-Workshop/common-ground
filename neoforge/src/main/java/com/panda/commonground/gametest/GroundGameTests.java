@@ -69,7 +69,7 @@ public final class GroundGameTests {
     }
 
     /**
-     * The shipped Terralith preset is loaded but maps nothing here (Terralith isn't installed), without a note; the
+     * The shipped presets are loaded but map nothing here (none of those mods is installed), without a note; the
      * test pack's preset maps its three biomes.
      */
     private static void presetOnlyExisting(GameTestHelper helper) {
@@ -78,8 +78,8 @@ public final class GroundGameTests {
             helper.fail("mapped " + mapped.keySet());
         }
         if (!mapped.get("cgtest:forest_like").origin().equals("preset cgtest:cgtest")) helper.fail("origin " + mapped.get("cgtest:forest_like"));
-        if (Ground.mappings().notes().stream().anyMatch(n -> n.startsWith("terralith:"))) helper.fail("notes " + Ground.mappings().notes());
-        if (!Ground.presetIds().contains("commonground:terralith")) helper.fail("presets loaded " + Ground.presetIds());
+        if (Ground.mappings().notes().stream().anyMatch(n -> !n.startsWith("cgtest:"))) helper.fail("notes " + Ground.mappings().notes());
+        if (!Ground.presetIds().containsAll(Set.of("commonground:terralith", "commonground:biomes-o-plenty", "commonground:betterend"))) helper.fail("presets loaded " + Ground.presetIds());
         helper.succeed();
     }
 

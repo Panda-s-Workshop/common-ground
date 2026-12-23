@@ -1,0 +1,71 @@
+{
+  "mod": "stellarity",
+  "mappings": {
+    "stellarity:amethyst_forest": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:ashfall_deltas": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:blazing_dunes": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:crystal_crags": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:dragons_den": [],
+    "stellarity:end_shrubland": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:end_wilds": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:ender_wastes": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:endless_dunes": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:fiery_hills": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:flesh_tundra": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:frosted_hills": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:frosted_valley": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:frozen_marsh": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:frozen_shrubland": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:frozen_spikes": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:hallowed_tundra": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:prismarine_forest": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:prismatic_dunes": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:sculk_growth": [
+      "minecraft:end_midlands"
+    ],
+    "stellarity:the_hallow": [
+      "minecraft:end_highlands"
+    ],
+    "stellarity:the_nest": [],
+    "stellarity:the_void": [],
+    "stellarity:warped_marsh": [
+      "minecraft:end_highlands"
+    ]
+  }
+}

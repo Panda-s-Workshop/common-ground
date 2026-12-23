@@ -6,10 +6,12 @@ A Minecraft 26.3 mod for NeoForge (26.3.0.89) and Fabric (Fabric API 0.161.0), J
 
 Biome mods' biomes count as the vanilla biomes they resemble, so every mob mod's mobs spawn there. Mob mods give
 their mobs vanilla biomes, by id or by tag; a biome mod's forest is neither, so those mobs thin out or vanish there.
-Common Ground maps each modded biome onto its vanilla twin for spawning, with a built-in preset for Terralith and
+Common Ground maps each modded biome onto its vanilla twin for spawning, with built-in presets for 27 biome mods and
 one config line for anything else. Terrain, features and structures stay as the biome mod made them.
 
-In beta: more presets are on the way.
+In beta. The presets are in `common/src/main/resources/data/commonground/commonground/preset`, one file per biome mod. A
+preset waits until its mod is installed. Most of those mods have no build for this Minecraft yet, so their presets follow
+the biome ids in the mods' current files; the Terralith one is also tested in game, on 26.3.
 
 ## Build and run
 

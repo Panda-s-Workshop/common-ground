@@ -1,0 +1,38 @@
+{
+  "mod": "profundis",
+  "mappings": {
+    "profundis:amethyst_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:arid_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:black_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:dirt_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:floral_lush_caves": [
+      "minecraft:lush_caves"
+    ],
+    "profundis:frozen_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:molten_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:mushroom_caves": [
+      "minecraft:lush_caves"
+    ],
+    "profundis:painted_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "profundis:sparse_lush_caves": [
+      "minecraft:lush_caves"
+    ],
+    "profundis:white_caves": [
+      "minecraft:dripstone_caves"
+    ]
+  }
+}

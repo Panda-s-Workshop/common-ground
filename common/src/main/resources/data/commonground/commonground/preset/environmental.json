@@ -1,0 +1,41 @@
+{
+  "mod": "environmental",
+  "mappings": {
+    "environmental:blossom_valleys": [
+      "minecraft:cherry_grove"
+    ],
+    "environmental:blossom_woods": [
+      "minecraft:cherry_grove"
+    ],
+    "environmental:cedar_bank": [
+      "minecraft:swamp"
+    ],
+    "environmental:cedar_river": [
+      "minecraft:river"
+    ],
+    "environmental:cedar_riverine": [
+      "minecraft:swamp"
+    ],
+    "environmental:cedar_swamp": [
+      "minecraft:swamp"
+    ],
+    "environmental:marsh": [
+      "minecraft:swamp"
+    ],
+    "environmental:old_growth_pine_barrens": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "environmental:pine_barrens": [
+      "minecraft:taiga"
+    ],
+    "environmental:pine_slopes": [
+      "minecraft:windswept_forest"
+    ],
+    "environmental:snowy_old_growth_pine_barrens": [
+      "minecraft:snowy_taiga"
+    ],
+    "environmental:snowy_pine_barrens": [
+      "minecraft:snowy_taiga"
+    ]
+  }
+}

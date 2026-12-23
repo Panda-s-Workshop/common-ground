@@ -1,0 +1,104 @@
+{
+  "mod": "wilderwild",
+  "mappings": {
+    "wilderwild:arid_forest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:arid_savanna": [
+      "minecraft:savanna"
+    ],
+    "wilderwild:birch_jungle": [
+      "minecraft:jungle",
+      "minecraft:birch_forest"
+    ],
+    "wilderwild:birch_taiga": [
+      "minecraft:birch_forest",
+      "minecraft:taiga"
+    ],
+    "wilderwild:cypress_wetlands": [
+      "minecraft:swamp"
+    ],
+    "wilderwild:dark_birch_forest": [
+      "minecraft:dark_forest",
+      "minecraft:birch_forest"
+    ],
+    "wilderwild:dark_taiga": [
+      "minecraft:taiga",
+      "minecraft:dark_forest"
+    ],
+    "wilderwild:dying_forest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:dying_mixed_forest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:flower_field": [
+      "minecraft:sunflower_plains"
+    ],
+    "wilderwild:frozen_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "wilderwild:magmatic_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "wilderwild:maple_forest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:mesoglea_caves": [
+      "minecraft:lush_caves"
+    ],
+    "wilderwild:mixed_forest": [
+      "minecraft:forest",
+      "minecraft:taiga"
+    ],
+    "wilderwild:oasis": [
+      "minecraft:desert"
+    ],
+    "wilderwild:old_growth_birch_taiga": [
+      "minecraft:old_growth_birch_forest",
+      "minecraft:taiga"
+    ],
+    "wilderwild:old_growth_dark_forest": [
+      "minecraft:dark_forest"
+    ],
+    "wilderwild:parched_forest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:rainforest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:semi_birch_forest": [
+      "minecraft:birch_forest",
+      "minecraft:forest"
+    ],
+    "wilderwild:snowy_dying_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "wilderwild:snowy_dying_mixed_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "wilderwild:snowy_old_growth_pine_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "wilderwild:sparse_birch_jungle": [
+      "minecraft:sparse_jungle",
+      "minecraft:birch_forest"
+    ],
+    "wilderwild:sparse_forest": [
+      "minecraft:forest"
+    ],
+    "wilderwild:temperate_rainforest": [
+      "minecraft:forest",
+      "minecraft:taiga"
+    ],
+    "wilderwild:tundra": [
+      "minecraft:taiga"
+    ],
+    "wilderwild:warm_beach": [
+      "minecraft:beach"
+    ],
+    "wilderwild:warm_river": [
+      "minecraft:river"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mod": "yungscavebiomes",
+  "mappings": {
+    "yungscavebiomes:frosted_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "yungscavebiomes:lost_caves": [
+      "minecraft:dripstone_caves"
+    ]
+  }
+}

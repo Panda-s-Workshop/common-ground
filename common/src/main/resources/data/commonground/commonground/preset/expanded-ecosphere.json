@@ -1,0 +1,581 @@
+{
+  "mod": "wythers",
+  "mappings": {
+    "wythers:ancient_copper_beech_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:ancient_emerald_beech_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:ancient_golden_beech_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:ancient_moss_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:ancient_mossy_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:ancient_oak_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:ancient_taiga": [
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "wythers:andesite_crags": [
+      "minecraft:windswept_hills"
+    ],
+    "wythers:aspen_crags": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:autumnal_birch_forest": [
+      "minecraft:birch_forest"
+    ],
+    "wythers:autumnal_crags": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:autumnal_flower_forest": [
+      "minecraft:flower_forest"
+    ],
+    "wythers:autumnal_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:autumnal_forest_edge": [
+      "minecraft:forest"
+    ],
+    "wythers:autumnal_plains": [
+      "minecraft:plains"
+    ],
+    "wythers:autumnal_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:ayers_rock": [
+      "minecraft:badlands"
+    ],
+    "wythers:badlands_canyon": [
+      "minecraft:badlands"
+    ],
+    "wythers:badlands_desert": [
+      "minecraft:badlands"
+    ],
+    "wythers:badlands_river": [
+      "minecraft:river"
+    ],
+    "wythers:bamboo_jungle_canyon": [
+      "minecraft:bamboo_jungle"
+    ],
+    "wythers:bamboo_jungle_highlands": [
+      "minecraft:bamboo_jungle"
+    ],
+    "wythers:bamboo_jungle_swamp": [
+      "minecraft:bamboo_jungle"
+    ],
+    "wythers:bamboo_swamp": [
+      "minecraft:bamboo_jungle"
+    ],
+    "wythers:bayou": [
+      "minecraft:swamp"
+    ],
+    "wythers:berry_bog": [
+      "minecraft:swamp"
+    ],
+    "wythers:billabong": [
+      "minecraft:river"
+    ],
+    "wythers:birch_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:birch_taiga": [
+      "minecraft:birch_forest",
+      "minecraft:taiga"
+    ],
+    "wythers:black_beach": [
+      "minecraft:beach"
+    ],
+    "wythers:black_river": [
+      "minecraft:river"
+    ],
+    "wythers:boreal_forest_red": [
+      "minecraft:taiga"
+    ],
+    "wythers:boreal_forest_yellow": [
+      "minecraft:taiga"
+    ],
+    "wythers:cactus_desert": [
+      "minecraft:desert"
+    ],
+    "wythers:calcite_caverns": [
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:calcite_coast": [
+      "minecraft:stony_shore"
+    ],
+    "wythers:chaparral": [
+      "minecraft:savanna"
+    ],
+    "wythers:coastal_mangroves": [
+      "minecraft:mangrove_swamp"
+    ],
+    "wythers:cold_island": [
+      "minecraft:taiga"
+    ],
+    "wythers:cold_plains": [
+      "minecraft:plains"
+    ],
+    "wythers:cold_stony_shore": [
+      "minecraft:stony_shore"
+    ],
+    "wythers:cool_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:cool_forest_edge": [
+      "minecraft:forest"
+    ],
+    "wythers:cool_plains": [
+      "minecraft:meadow"
+    ],
+    "wythers:cool_stony_canyons": [
+      "minecraft:windswept_hills"
+    ],
+    "wythers:cool_stony_peaks": [
+      "minecraft:stony_peaks"
+    ],
+    "wythers:crimson_tundra": [
+      "minecraft:jagged_peaks"
+    ],
+    "wythers:danakil_desert": [
+      "minecraft:desert"
+    ],
+    "wythers:deep_dark_forest": [
+      "minecraft:dark_forest"
+    ],
+    "wythers:deep_dark_incursion": [
+      "minecraft:deep_dark"
+    ],
+    "wythers:deep_desert": [
+      "minecraft:desert"
+    ],
+    "wythers:deep_desert_river": [
+      "minecraft:river"
+    ],
+    "wythers:deep_icy_ocean": [
+      "minecraft:deep_frozen_ocean"
+    ],
+    "wythers:deep_snowy_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "wythers:deep_underground": [
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:deepslate_shore": [
+      "minecraft:stony_shore"
+    ],
+    "wythers:desert_beach": [
+      "minecraft:beach"
+    ],
+    "wythers:desert_island": [
+      "minecraft:desert"
+    ],
+    "wythers:desert_lakes": [
+      "minecraft:desert"
+    ],
+    "wythers:desert_pinnacles": [
+      "minecraft:desert"
+    ],
+    "wythers:desert_river": [
+      "minecraft:river"
+    ],
+    "wythers:dripleaf_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:dry_savanna": [
+      "minecraft:savanna"
+    ],
+    "wythers:dry_tropical_forest": [
+      "minecraft:savanna"
+    ],
+    "wythers:dry_tropical_grassland": [
+      "minecraft:savanna"
+    ],
+    "wythers:eucalyptus_deanei_forest": [
+      "minecraft:jungle"
+    ],
+    "wythers:eucalyptus_jungle": [
+      "minecraft:jungle"
+    ],
+    "wythers:eucalyptus_jungle_canyon": [
+      "minecraft:jungle"
+    ],
+    "wythers:eucalyptus_salubris_woodland": [
+      "minecraft:savanna"
+    ],
+    "wythers:eucalyptus_woodland": [
+      "minecraft:savanna"
+    ],
+    "wythers:fen": [
+      "minecraft:swamp"
+    ],
+    "wythers:flooded_jungle": [
+      "minecraft:jungle"
+    ],
+    "wythers:flooded_rainforest": [
+      "minecraft:jungle"
+    ],
+    "wythers:flooded_savanna": [
+      "minecraft:savanna",
+      "minecraft:swamp"
+    ],
+    "wythers:flooded_temperate_rainforest": [
+      "minecraft:swamp"
+    ],
+    "wythers:flowering_pantanal": [
+      "minecraft:flower_forest",
+      "minecraft:swamp"
+    ],
+    "wythers:forbidden_forest": [
+      "minecraft:dark_forest"
+    ],
+    "wythers:forest_edge": [
+      "minecraft:forest"
+    ],
+    "wythers:forested_highlands": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:frigid_island": [
+      "minecraft:snowy_plains"
+    ],
+    "wythers:frozen_island": [
+      "minecraft:snowy_taiga"
+    ],
+    "wythers:fungous_dripstone_caves": [
+      "minecraft:lush_caves",
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:giant_sequoia_forest": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "wythers:glacial_cliffs": [
+      "minecraft:frozen_peaks"
+    ],
+    "wythers:granite_canyon": [
+      "minecraft:windswept_hills"
+    ],
+    "wythers:gravelly_beach": [
+      "minecraft:beach"
+    ],
+    "wythers:gravelly_river": [
+      "minecraft:river"
+    ],
+    "wythers:guelta": [
+      "minecraft:desert"
+    ],
+    "wythers:harvest_fields": [
+      "minecraft:plains"
+    ],
+    "wythers:highland_plains": [
+      "minecraft:meadow"
+    ],
+    "wythers:highland_tropical_rainforest": [
+      "minecraft:jungle"
+    ],
+    "wythers:highlands": [
+      "minecraft:jagged_peaks"
+    ],
+    "wythers:huangshan_highlands": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:humid_tropical_grassland": [
+      "minecraft:savanna"
+    ],
+    "wythers:ice_cap": [
+      "minecraft:snowy_plains"
+    ],
+    "wythers:icy_crags": [
+      "minecraft:jagged_peaks"
+    ],
+    "wythers:icy_ocean": [
+      "minecraft:frozen_ocean"
+    ],
+    "wythers:icy_river": [
+      "minecraft:frozen_river"
+    ],
+    "wythers:icy_shore": [
+      "minecraft:snowy_beach"
+    ],
+    "wythers:icy_volcano": [
+      "minecraft:frozen_peaks"
+    ],
+    "wythers:jacaranda_savanna": [
+      "minecraft:savanna"
+    ],
+    "wythers:jade_highlands": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:jungle_canyon": [
+      "minecraft:jungle"
+    ],
+    "wythers:jungle_island": [
+      "minecraft:jungle"
+    ],
+    "wythers:jungle_river": [
+      "minecraft:river"
+    ],
+    "wythers:kwongan_heath": [
+      "minecraft:badlands"
+    ],
+    "wythers:lantern_river": [
+      "minecraft:river"
+    ],
+    "wythers:lapacho_plains": [
+      "minecraft:plains"
+    ],
+    "wythers:larch_taiga": [
+      "minecraft:taiga"
+    ],
+    "wythers:lichenous_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:lichenous_dripstone_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:lush_dripstone_caves": [
+      "minecraft:lush_caves"
+    ],
+    "wythers:lush_fungous_dripstone_caves": [
+      "minecraft:lush_caves"
+    ],
+    "wythers:lush_shroom_caves": [
+      "minecraft:lush_caves"
+    ],
+    "wythers:maple_mountains": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:marsh": [
+      "minecraft:swamp"
+    ],
+    "wythers:mediterranean_island": [
+      "minecraft:forest"
+    ],
+    "wythers:mediterranean_island_thermal_springs": [
+      "minecraft:forest"
+    ],
+    "wythers:mossy_caves": [
+      "minecraft:lush_caves"
+    ],
+    "wythers:mossy_dripstone_caves": [
+      "minecraft:lush_caves",
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:mud_pools": [
+      "minecraft:swamp"
+    ],
+    "wythers:mushroom_caves": [
+      "minecraft:lush_caves"
+    ],
+    "wythers:mushroom_island": [
+      "minecraft:mushroom_fields"
+    ],
+    "wythers:old_growth_taiga_crags": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:old_growth_taiga_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:outback": [
+      "minecraft:badlands"
+    ],
+    "wythers:outback_desert": [
+      "minecraft:badlands"
+    ],
+    "wythers:pantanal": [
+      "minecraft:swamp",
+      "minecraft:sparse_jungle"
+    ],
+    "wythers:phantasmal_forest": [
+      "minecraft:dark_forest"
+    ],
+    "wythers:phantasmal_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:pine_barrens": [
+      "minecraft:taiga"
+    ],
+    "wythers:red_desert": [
+      "minecraft:badlands"
+    ],
+    "wythers:red_rock_canyon": [
+      "minecraft:badlands"
+    ],
+    "wythers:sakura_forest": [
+      "minecraft:cherry_grove"
+    ],
+    "wythers:salt_lakes_pink": [
+      "minecraft:desert"
+    ],
+    "wythers:salt_lakes_turquoise": [
+      "minecraft:desert"
+    ],
+    "wythers:salt_lakes_white": [
+      "minecraft:desert"
+    ],
+    "wythers:sand_dunes": [
+      "minecraft:beach"
+    ],
+    "wythers:sandy_jungle": [
+      "minecraft:jungle"
+    ],
+    "wythers:savanna_badlands": [
+      "minecraft:badlands",
+      "minecraft:savanna"
+    ],
+    "wythers:savanna_basaltic_incursions": [
+      "minecraft:savanna"
+    ],
+    "wythers:savanna_river": [
+      "minecraft:river"
+    ],
+    "wythers:scrub_forest": [
+      "minecraft:savanna"
+    ],
+    "wythers:scrubland": [
+      "minecraft:savanna"
+    ],
+    "wythers:snowy_bog": [
+      "minecraft:swamp",
+      "minecraft:snowy_plains"
+    ],
+    "wythers:snowy_canyon": [
+      "minecraft:snowy_slopes"
+    ],
+    "wythers:snowy_fen": [
+      "minecraft:swamp",
+      "minecraft:snowy_plains"
+    ],
+    "wythers:snowy_peaks": [
+      "minecraft:jagged_peaks"
+    ],
+    "wythers:snowy_thermal_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "wythers:snowy_tundra": [
+      "minecraft:snowy_plains"
+    ],
+    "wythers:sparse_bamboo_jungle": [
+      "minecraft:sparse_jungle"
+    ],
+    "wythers:sparse_eucalyptus_jungle": [
+      "minecraft:sparse_jungle"
+    ],
+    "wythers:sparse_eucalyptus_woodland": [
+      "minecraft:sparse_jungle"
+    ],
+    "wythers:spring_flower_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "wythers:spring_flower_forest": [
+      "minecraft:flower_forest"
+    ],
+    "wythers:stony_canyon": [
+      "minecraft:windswept_hills"
+    ],
+    "wythers:subtropical_forest": [
+      "minecraft:forest"
+    ],
+    "wythers:subtropical_forest_edge": [
+      "minecraft:forest"
+    ],
+    "wythers:subtropical_grassland": [
+      "minecraft:plains"
+    ],
+    "wythers:taiga_crags": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:tangled_forest": [
+      "minecraft:swamp"
+    ],
+    "wythers:temperate_island": [
+      "minecraft:forest"
+    ],
+    "wythers:temperate_rainforest": [
+      "minecraft:taiga"
+    ],
+    "wythers:temperate_rainforest_crags": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:tepui": [
+      "minecraft:jungle"
+    ],
+    "wythers:thermal_taiga": [
+      "minecraft:taiga"
+    ],
+    "wythers:thermal_taiga_crags": [
+      "minecraft:windswept_forest"
+    ],
+    "wythers:tibesti_mountains": [
+      "minecraft:desert"
+    ],
+    "wythers:tropical_beach": [
+      "minecraft:beach"
+    ],
+    "wythers:tropical_forest": [
+      "minecraft:sparse_jungle"
+    ],
+    "wythers:tropical_forest_canyon": [
+      "minecraft:jungle"
+    ],
+    "wythers:tropical_forest_river": [
+      "minecraft:river"
+    ],
+    "wythers:tropical_grassland": [
+      "minecraft:savanna"
+    ],
+    "wythers:tropical_island": [
+      "minecraft:jungle"
+    ],
+    "wythers:tropical_rainforest": [
+      "minecraft:jungle"
+    ],
+    "wythers:tropical_volcano": [
+      "minecraft:stony_peaks"
+    ],
+    "wythers:tsingy_forest": [
+      "minecraft:savanna"
+    ],
+    "wythers:tundra": [
+      "minecraft:plains"
+    ],
+    "wythers:underground": [
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:volcanic_chamber": [
+      "minecraft:dripstone_caves"
+    ],
+    "wythers:volcanic_crater": [
+      "minecraft:stony_peaks"
+    ],
+    "wythers:volcano": [
+      "minecraft:stony_peaks"
+    ],
+    "wythers:warm_birch_forest": [
+      "minecraft:birch_forest"
+    ],
+    "wythers:warm_stony_shore": [
+      "minecraft:stony_shore"
+    ],
+    "wythers:waterlily_swamp": [
+      "minecraft:swamp"
+    ],
+    "wythers:windswept_jungle": [
+      "minecraft:jungle"
+    ],
+    "wythers:wistman_woods": [
+      "minecraft:dark_forest"
+    ],
+    "wythers:wooded_desert": [
+      "minecraft:desert"
+    ],
+    "wythers:wooded_savanna": [
+      "minecraft:savanna"
+    ]
+  }
+}

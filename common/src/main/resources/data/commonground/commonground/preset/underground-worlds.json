@@ -1,0 +1,23 @@
+{
+  "mod": "undergroundworlds",
+  "mappings": {
+    "undergroundworlds:glowshroom_cave": [
+      "minecraft:lush_caves"
+    ],
+    "undergroundworlds:mushroom_cave": [
+      "minecraft:lush_caves"
+    ],
+    "undergroundworlds:spider_cave": [
+      "minecraft:dripstone_caves"
+    ],
+    "undergroundworlds:underground_desert": [
+      "minecraft:dripstone_caves"
+    ],
+    "undergroundworlds:underground_jungle": [
+      "minecraft:lush_caves"
+    ],
+    "undergroundworlds:underground_tundra": [
+      "minecraft:dripstone_caves"
+    ]
+  }
+}

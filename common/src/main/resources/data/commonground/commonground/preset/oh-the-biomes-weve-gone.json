@@ -1,0 +1,179 @@
+{
+  "mod": "biomeswevegone",
+  "mappings": {
+    "biomeswevegone:allium_shrubland": [
+      "minecraft:sunflower_plains"
+    ],
+    "biomeswevegone:amaranth_grassland": [
+      "minecraft:sunflower_plains"
+    ],
+    "biomeswevegone:araucaria_savanna": [
+      "minecraft:savanna"
+    ],
+    "biomeswevegone:aspen_boreal": [
+      "minecraft:birch_forest"
+    ],
+    "biomeswevegone:asphodel_meadow": [
+      "minecraft:meadow"
+    ],
+    "biomeswevegone:atacama_outback": [
+      "minecraft:desert"
+    ],
+    "biomeswevegone:baobab_savanna": [
+      "minecraft:savanna"
+    ],
+    "biomeswevegone:basalt_barrera": [
+      "minecraft:stony_shore"
+    ],
+    "biomeswevegone:bayou": [
+      "minecraft:swamp"
+    ],
+    "biomeswevegone:black_forest": [
+      "minecraft:dark_forest"
+    ],
+    "biomeswevegone:canadian_shield": [
+      "minecraft:taiga"
+    ],
+    "biomeswevegone:cika_woods": [
+      "minecraft:forest"
+    ],
+    "biomeswevegone:coconino_meadow": [
+      "minecraft:plains"
+    ],
+    "biomeswevegone:coniferous_forest": [
+      "minecraft:taiga"
+    ],
+    "biomeswevegone:crag_gardens": [
+      "minecraft:jungle"
+    ],
+    "biomeswevegone:crimson_tundra": [
+      "minecraft:taiga"
+    ],
+    "biomeswevegone:cypress_swamplands": [
+      "minecraft:swamp"
+    ],
+    "biomeswevegone:cypress_wetlands": [
+      "minecraft:swamp"
+    ],
+    "biomeswevegone:dacite_ridges": [
+      "minecraft:windswept_forest"
+    ],
+    "biomeswevegone:dacite_shore": [
+      "minecraft:stony_shore"
+    ],
+    "biomeswevegone:dead_sea": [
+      "minecraft:ocean"
+    ],
+    "biomeswevegone:ebony_woods": [
+      "minecraft:dark_forest"
+    ],
+    "biomeswevegone:enchanted_tangle": [
+      "minecraft:flower_forest"
+    ],
+    "biomeswevegone:eroded_borealis": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomeswevegone:firecracker_chaparral": [
+      "minecraft:savanna"
+    ],
+    "biomeswevegone:forgotten_forest": [
+      "minecraft:dark_forest"
+    ],
+    "biomeswevegone:fragment_jungle": [
+      "minecraft:jungle"
+    ],
+    "biomeswevegone:frosted_coniferous_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomeswevegone:frosted_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomeswevegone:howling_peaks": [
+      "minecraft:grove"
+    ],
+    "biomeswevegone:ironwood_gour": [
+      "minecraft:savanna"
+    ],
+    "biomeswevegone:jacaranda_jungle": [
+      "minecraft:jungle"
+    ],
+    "biomeswevegone:lush_stacks": [
+      "minecraft:ocean"
+    ],
+    "biomeswevegone:maple_taiga": [
+      "minecraft:taiga"
+    ],
+    "biomeswevegone:mojave_desert": [
+      "minecraft:desert"
+    ],
+    "biomeswevegone:orchard": [
+      "minecraft:flower_forest"
+    ],
+    "biomeswevegone:overgrowth_woodlands": [
+      "minecraft:forest"
+    ],
+    "biomeswevegone:pale_bog": [
+      "minecraft:swamp"
+    ],
+    "biomeswevegone:palisade_grove": [
+      "minecraft:forest"
+    ],
+    "biomeswevegone:prairie": [
+      "minecraft:plains"
+    ],
+    "biomeswevegone:pumpkin_valley": [
+      "minecraft:plains"
+    ],
+    "biomeswevegone:rainbow_beach": [
+      "minecraft:beach"
+    ],
+    "biomeswevegone:red_rock_peaks": [
+      "minecraft:eroded_badlands"
+    ],
+    "biomeswevegone:red_rock_valley": [
+      "minecraft:badlands"
+    ],
+    "biomeswevegone:redwood_thicket": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "biomeswevegone:rose_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "biomeswevegone:rugged_badlands": [
+      "minecraft:badlands"
+    ],
+    "biomeswevegone:sakura_grove": [
+      "minecraft:cherry_grove"
+    ],
+    "biomeswevegone:shattered_glacier": [
+      "minecraft:ice_spikes"
+    ],
+    "biomeswevegone:sierra_badlands": [
+      "minecraft:wooded_badlands"
+    ],
+    "biomeswevegone:skyris_vale": [
+      "minecraft:forest"
+    ],
+    "biomeswevegone:temperate_grove": [
+      "minecraft:plains"
+    ],
+    "biomeswevegone:tropical_rainforest": [
+      "minecraft:jungle"
+    ],
+    "biomeswevegone:tuscany_plains": [
+      "minecraft:plains"
+    ],
+    "biomeswevegone:weeping_witch_forest": [
+      "minecraft:dark_forest"
+    ],
+    "biomeswevegone:white_mangrove_marshes": [
+      "minecraft:mangrove_swamp"
+    ],
+    "biomeswevegone:windswept_desert": [
+      "minecraft:desert"
+    ],
+    "biomeswevegone:zelkova_forest": [
+      "minecraft:forest"
+    ]
+  }
+}

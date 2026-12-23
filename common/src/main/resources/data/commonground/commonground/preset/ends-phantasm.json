@@ -1,0 +1,11 @@
+{
+  "mod": "phantasm",
+  "mappings": {
+    "phantasm:acidburnt_abysses": [
+      "minecraft:end_midlands"
+    ],
+    "phantasm:dreaming_den": [
+      "minecraft:end_highlands"
+    ]
+  }
+}

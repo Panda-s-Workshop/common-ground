@@ -1,0 +1,53 @@
+{
+  "mod": "atmospheric",
+  "mappings": {
+    "atmospheric:aspen_parkland": [
+      "minecraft:forest"
+    ],
+    "atmospheric:dunes": [
+      "minecraft:desert"
+    ],
+    "atmospheric:flourishing_dunes": [
+      "minecraft:desert"
+    ],
+    "atmospheric:grimwoods": [
+      "minecraft:dark_forest"
+    ],
+    "atmospheric:hot_springs": [
+      "minecraft:taiga"
+    ],
+    "atmospheric:kousa_jungle": [
+      "minecraft:jungle"
+    ],
+    "atmospheric:laurel_forest": [
+      "minecraft:forest"
+    ],
+    "atmospheric:petrified_dunes": [
+      "minecraft:desert"
+    ],
+    "atmospheric:rainforest": [
+      "minecraft:jungle"
+    ],
+    "atmospheric:rainforest_basin": [
+      "minecraft:jungle"
+    ],
+    "atmospheric:rocky_dunes": [
+      "minecraft:desert"
+    ],
+    "atmospheric:scrubland": [
+      "minecraft:savanna"
+    ],
+    "atmospheric:snowy_scrubland": [
+      "minecraft:snowy_plains"
+    ],
+    "atmospheric:sparse_rainforest": [
+      "minecraft:sparse_jungle"
+    ],
+    "atmospheric:sparse_rainforest_basin": [
+      "minecraft:sparse_jungle"
+    ],
+    "atmospheric:spiny_thicket": [
+      "minecraft:desert"
+    ]
+  }
+}

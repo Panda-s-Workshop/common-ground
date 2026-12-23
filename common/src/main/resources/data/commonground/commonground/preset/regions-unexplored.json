@@ -1,0 +1,239 @@
+{
+  "mod": "regions_unexplored",
+  "mappings": {
+    "regions_unexplored:alpha_grove": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:ancient_delta": [
+      "minecraft:lush_caves"
+    ],
+    "regions_unexplored:arid_mountains": [
+      "minecraft:windswept_savanna"
+    ],
+    "regions_unexplored:ashen_woodland": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:autumnal_maple_forest": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:bamboo_forest": [
+      "minecraft:bamboo_jungle"
+    ],
+    "regions_unexplored:baobab_savanna": [
+      "minecraft:savanna"
+    ],
+    "regions_unexplored:barley_fields": [
+      "minecraft:plains"
+    ],
+    "regions_unexplored:bayou": [
+      "minecraft:swamp"
+    ],
+    "regions_unexplored:bioshroom_caves": [
+      "minecraft:lush_caves"
+    ],
+    "regions_unexplored:blackstone_basin": [
+      "minecraft:basalt_deltas"
+    ],
+    "regions_unexplored:blackwood_taiga": [
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "regions_unexplored:boreal_taiga": [
+      "minecraft:taiga"
+    ],
+    "regions_unexplored:chalk_cliffs": [
+      "minecraft:windswept_hills"
+    ],
+    "regions_unexplored:clover_plains": [
+      "minecraft:plains"
+    ],
+    "regions_unexplored:cold_boreal_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "regions_unexplored:cold_deciduous_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "regions_unexplored:cold_river": [
+      "minecraft:frozen_river"
+    ],
+    "regions_unexplored:deciduous_forest": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:dry_bushland": [
+      "minecraft:savanna"
+    ],
+    "regions_unexplored:eucalyptus_forest": [
+      "minecraft:jungle"
+    ],
+    "regions_unexplored:fen": [
+      "minecraft:swamp"
+    ],
+    "regions_unexplored:flower_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "regions_unexplored:frozen_pine_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "regions_unexplored:frozen_tundra": [
+      "minecraft:snowy_plains"
+    ],
+    "regions_unexplored:fungal_fen": [
+      "minecraft:swamp"
+    ],
+    "regions_unexplored:glistering_meadow": [
+      "minecraft:nether_wastes"
+    ],
+    "regions_unexplored:golden_boreal_taiga": [
+      "minecraft:taiga"
+    ],
+    "regions_unexplored:grassland": [
+      "minecraft:plains"
+    ],
+    "regions_unexplored:grassy_beach": [
+      "minecraft:beach"
+    ],
+    "regions_unexplored:gravel_beach": [
+      "minecraft:beach"
+    ],
+    "regions_unexplored:highland_fields": [
+      "minecraft:meadow"
+    ],
+    "regions_unexplored:hyacinth_deeps": [
+      "minecraft:deep_lukewarm_ocean"
+    ],
+    "regions_unexplored:icy_heights": [
+      "minecraft:frozen_peaks"
+    ],
+    "regions_unexplored:infernal_holt": [
+      "minecraft:crimson_forest"
+    ],
+    "regions_unexplored:inferno": [
+      "minecraft:dripstone_caves"
+    ],
+    "regions_unexplored:joshua_desert": [
+      "minecraft:desert"
+    ],
+    "regions_unexplored:magnolia_woodland": [
+      "minecraft:flower_forest"
+    ],
+    "regions_unexplored:maple_forest": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:marsh": [
+      "minecraft:swamp"
+    ],
+    "regions_unexplored:mauve_hills": [
+      "minecraft:flower_forest"
+    ],
+    "regions_unexplored:mountains": [
+      "minecraft:windswept_hills"
+    ],
+    "regions_unexplored:muddy_river": [
+      "minecraft:river"
+    ],
+    "regions_unexplored:mycotoxic_undergrowth": [
+      "minecraft:warped_forest"
+    ],
+    "regions_unexplored:old_growth_bayou": [
+      "minecraft:swamp"
+    ],
+    "regions_unexplored:old_growth_boreal_taiga": [
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "regions_unexplored:old_growth_forest": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:old_growth_golden_boreal_taiga": [
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "regions_unexplored:orchard": [
+      "minecraft:flower_forest"
+    ],
+    "regions_unexplored:outback": [
+      "minecraft:badlands"
+    ],
+    "regions_unexplored:pine_slopes": [
+      "minecraft:windswept_forest"
+    ],
+    "regions_unexplored:pine_taiga": [
+      "minecraft:taiga"
+    ],
+    "regions_unexplored:poppy_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "regions_unexplored:prairie": [
+      "minecraft:plains"
+    ],
+    "regions_unexplored:prismachasm": [
+      "minecraft:dripstone_caves"
+    ],
+    "regions_unexplored:pumpkin_fields": [
+      "minecraft:plains"
+    ],
+    "regions_unexplored:rainforest": [
+      "minecraft:jungle"
+    ],
+    "regions_unexplored:redstone_abyss": [
+      "minecraft:nether_wastes"
+    ],
+    "regions_unexplored:redstone_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "regions_unexplored:redwoods": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "regions_unexplored:rocky_meadow": [
+      "minecraft:meadow"
+    ],
+    "regions_unexplored:rocky_reef": [
+      "minecraft:lukewarm_ocean"
+    ],
+    "regions_unexplored:saguaro_desert": [
+      "minecraft:desert"
+    ],
+    "regions_unexplored:scorching_caves": [
+      "minecraft:dripstone_caves"
+    ],
+    "regions_unexplored:shrubland": [
+      "minecraft:plains"
+    ],
+    "regions_unexplored:silver_birch_forest": [
+      "minecraft:birch_forest"
+    ],
+    "regions_unexplored:sparse_rainforest": [
+      "minecraft:sparse_jungle"
+    ],
+    "regions_unexplored:sparse_redwoods": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "regions_unexplored:spires": [
+      "minecraft:ice_spikes"
+    ],
+    "regions_unexplored:steppe": [
+      "minecraft:savanna"
+    ],
+    "regions_unexplored:temperate_grove": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:towering_cliffs": [
+      "minecraft:windswept_hills"
+    ],
+    "regions_unexplored:tropical_river": [
+      "minecraft:river"
+    ],
+    "regions_unexplored:tropics": [
+      "minecraft:sparse_jungle"
+    ],
+    "regions_unexplored:tundra": [
+      "minecraft:taiga"
+    ],
+    "regions_unexplored:willow_forest": [
+      "minecraft:forest"
+    ],
+    "regions_unexplored:windswept_maple_forest": [
+      "minecraft:windswept_forest"
+    ],
+    "regions_unexplored:wisteria_grove": [
+      "minecraft:cherry_grove"
+    ]
+  }
+}

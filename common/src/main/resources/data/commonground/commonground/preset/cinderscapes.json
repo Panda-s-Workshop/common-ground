@@ -1,0 +1,17 @@
+{
+  "mod": "cinderscapes",
+  "mappings": {
+    "cinderscapes:ashy_shoals": [
+      "minecraft:basalt_deltas"
+    ],
+    "cinderscapes:blackstone_shales": [
+      "minecraft:basalt_deltas"
+    ],
+    "cinderscapes:luminous_grove": [
+      "minecraft:warped_forest"
+    ],
+    "cinderscapes:quartz_cavern": [
+      "minecraft:nether_wastes"
+    ]
+  }
+}

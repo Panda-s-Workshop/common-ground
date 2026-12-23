@@ -1,0 +1,74 @@
+{
+  "mod": "betterend",
+  "mappings": {
+    "betterend:amber_land": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:blossoming_spires": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:chorus_forest": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:crystal_mountains": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:dragon_graveyards": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:dry_shrubland": [
+      "minecraft:end_midlands"
+    ],
+    "betterend:dust_wastelands": [
+      "minecraft:end_midlands"
+    ],
+    "betterend:empty_aurora_cave": [],
+    "betterend:empty_end_cave": [],
+    "betterend:empty_smaragdant_cave": [],
+    "betterend:flower_islets": [
+      "minecraft:small_end_islands"
+    ],
+    "betterend:foggy_mushroomland": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:glowing_grasslands": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:ice_starfield": [
+      "minecraft:small_end_islands"
+    ],
+    "betterend:jade_cave": [],
+    "betterend:lantern_woods": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:lush_aurora_cave": [],
+    "betterend:lush_smaragdant_cave": [],
+    "betterend:megalake": [
+      "minecraft:end_midlands"
+    ],
+    "betterend:megalake_grove": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:neon_oasis": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:painted_mountains": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:shadow_forest": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:sulphur_springs": [
+      "minecraft:end_midlands"
+    ],
+    "betterend:umbra_valley": [
+      "minecraft:end_midlands"
+    ],
+    "betterend:umbrella_jungle": [
+      "minecraft:end_highlands"
+    ],
+    "betterend:waterfall_ponds": [
+      "minecraft:end_midlands"
+    ]
+  }
+}
