@@ -5,9 +5,8 @@ import net.minecraft.core.Holder;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.Mth;
 import net.minecraft.world.attribute.EnvironmentAttributeLayer;
-import net.minecraft.world.attribute.EnvironmentAttributes;
 import net.minecraft.world.level.biome.Biome;
-import net.minecraft.world.level.biome.BiomeManager;
+import net.minecraft.world.level.biome.BiomeResolver;
 import net.minecraft.world.level.biome.MobSpawnSettings;
 
 /**
@@ -40,13 +39,11 @@ public final class SpawnLayer {
     }
 
     /** The layer for one level, finding biomes the way the biome layer does. */
-    public static EnvironmentAttributeLayer.Positional<MobSpawnSettings> layer(BiomeManager biomes) {
-        boolean full = EnvironmentAttributes.NATURAL_MOB_SPAWNS.isFullResolutionBiomes();
+    public static EnvironmentAttributeLayer.Positional<MobSpawnSettings> layer(BiomeResolver biomes) {
         return (value, pos, interpolator) -> {
             Map<ResourceKey<Biome>, MobSpawnSettings> lists = filled;
             if (lists.isEmpty()) return value;
-            Holder<Biome> biome = full ? biomes.getBiome(Mth.floor(pos.x), Mth.floor(pos.y), Mth.floor(pos.z))
-                    : biomes.getNoiseBiomeAtPosition(pos.x, pos.y, pos.z);
+            Holder<Biome> biome = biomes.getBiome(Mth.floor(pos.x), Mth.floor(pos.y), Mth.floor(pos.z));
             MobSpawnSettings list = biome.unwrapKey().map(lists::get).orElse(null);
             return list == null ? value : list;
         };

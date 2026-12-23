@@ -4,6 +4,7 @@ import static com.panda.commonground.gametest.FillTests.describe;
 import static com.panda.commonground.gametest.FillTests.mobsAt;
 import static com.panda.commonground.gametest.FillTests.setBiome;
 
+import java.util.HashMap;
 import java.util.List;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
@@ -61,8 +62,8 @@ final class WorldgenTests {
         var random = level.getChunkSource().randomState();
         StructureStart start = hut.value().generate(hut, level.dimension(), level.registryAccess(), generator, generator.getBiomeSource(),
                 random.createClimateSampler(SamplerContext.EMPTY_UNCACHED), random, level.getStructureTemplateManager(), level.getSeed(),
-                chunk, 0, level, b -> true);
-        if (!start.isValid()) {
+                chunk, level, b -> true);
+        if (start == null) {
             helper.fail("no swamp hut start");
             return;
         }
@@ -72,6 +73,8 @@ final class WorldgenTests {
                 .getOrThrow(ResourceKey.create(Registries.BIOME, Identifier.parse("cgtest:forest_like")));
         FillBiomeCommand.fill(level, new BlockPos(box.minX(), box.minY(), box.minZ()), new BlockPos(box.maxX(), box.maxY(), box.maxZ()), forestLike);
         var access = level.getChunk(chunk.x(), chunk.z());
+        var starts = new HashMap<>(access.getAllStarts());
+        var references = new HashMap<>(access.getAllReferences());
         access.setStartForStructure(hut.value(), start);
         access.addReferenceForStructure(hut.value(), chunk.pack());
         try {
@@ -80,7 +83,8 @@ final class WorldgenTests {
             if (monsters.size() != 1 || !monsters.getFirst().startsWith("minecraft:witch ")) helper.fail("monsters in the hut " + monsters);
             if (creatures.size() != 1 || !creatures.getFirst().startsWith("minecraft:cat ")) helper.fail("creatures in the hut " + creatures);
         } finally {
-            access.setStartForStructure(hut.value(), StructureStart.INVALID_START);
+            access.setAllStarts(starts);
+            access.setAllReferences(references);
         }
         helper.succeed();
     }

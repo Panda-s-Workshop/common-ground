@@ -15,7 +15,10 @@ class TagRulesTest {
         assertFalse(rules.joins("minecraft:mineshaft_blocking"));
         assertFalse(rules.joins("minecraft:stronghold_biased_to"));
         assertFalse(rules.joins("minecraft:required_ocean_monument_surrounding"));
+        assertFalse(rules.joins("minecraft:generated_in_below_zero_retrogen"));
         assertTrue(rules.joins("minecraft:is_forest"));
+        assertTrue(rules.joins("minecraft:is_cave"));
+        assertTrue(rules.joins("minecraft:spawns_cold_variants_underground"));
         assertTrue(rules.joins("c:is_cold/overworld"));
         assertTrue(rules.joins("minecraft:spawns_cold_variant_frogs"));
     }

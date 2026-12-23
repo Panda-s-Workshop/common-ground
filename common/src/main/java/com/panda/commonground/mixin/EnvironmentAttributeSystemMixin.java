@@ -19,6 +19,6 @@ abstract class EnvironmentAttributeSystemMixin {
     @Inject(method = "addStaticLayers", at = @At("TAIL"))
     private static void commonground$fillLayer(EnvironmentAttributeSystem.Builder builder, LevelAccessor level, CallbackInfo ci) {
         if (level.isClientSide()) return;
-        builder.addPositionalLayer(EnvironmentAttributes.NATURAL_MOB_SPAWNS, SpawnLayer.layer(level.getBiomeManager()));
+        builder.addPositionalLayer(EnvironmentAttributes.NATURAL_MOB_SPAWNS, SpawnLayer.layer(level));
     }
 }
