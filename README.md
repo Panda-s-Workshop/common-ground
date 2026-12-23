@@ -10,8 +10,9 @@ Common Ground maps each modded biome onto its vanilla twin for spawning, with bu
 one config line for anything else. Terrain, features and structures stay as the biome mod made them.
 
 In beta. The presets are in `common/src/main/resources/data/commonground/commonground/preset`, one file per biome mod. A
-preset waits until its mod is installed. Most of those mods have no build for this Minecraft yet, so their presets follow
-the biome ids in the mods' current files; the Terralith one is also tested in game, on 26.3.
+preset waits until its mod is installed. The Terralith one is tested in game, on 26.3. Nine more were checked on a 26.3
+server with the mod installed, where every biome was mapped: Biomes O' Plenty, BetterEnd, BetterNether, Incendium, Nullscape,
+Promenade, Stellarity, Terrestria (Fabric) and Wilder Wild. The other 17 follow the biome ids in the mods' current files.
 
 ## Build and run
 
