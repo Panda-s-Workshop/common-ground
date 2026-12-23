@@ -143,18 +143,16 @@ public final class MappingLines {
             # Common Ground: which biome counts as which for mob spawns.
             #
             # A biome mapped onto another keeps its own spawns and also spawns the other biome's mobs it lacks, at that
-            # biome's weights, so mob mods that only know vanilla biomes reach modded ones. Presets for popular biome mods
-            # are built in; lines here win over presets and over guesses. /reload reads this file again.
+            # biome's weights, so mob mods that only know vanilla biomes reach modded ones. A preset for Terralith is
+            # built in; lines here win over presets. /reload reads this file again.
             #
             # Mapping lines (the first target wins a mob both targets have):
             #   terralith:moonlight_grove = minecraft:forest
             #   terralith:snowy_cherry_grove = minecraft:cherry_grove, minecraft:snowy_taiga
             #   biomesoplenty:mediterranean_forest = none      (no mapping, whatever a preset says)
-            #   terrestria:* = auto                            (every unmapped biome of that mod gets a best guess)
-            #   somemod:* = none                               (no presets and no guesses for that mod)
+            #   somemod:* = none                               (no presets for that mod)
             #
             # Options:
-            #   @guess on|off            best guess for biomes nothing maps (default on)
             #   @repair on|off           NeoForge: let biome modifiers add spawns to biomes that write their spawn list
             #                            as a bare value, as Fabric does (default on; needs a restart)
             #   @exclude-mob <id|ns:*>   never copy this mob from a target

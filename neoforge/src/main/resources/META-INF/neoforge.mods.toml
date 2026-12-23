@@ -6,6 +6,7 @@ issueTrackerURL="https://github.com/Panda-s-Workshop/common-ground/issues"
 [[mods]]
 modId="${mod_id}"
 version="${mod_version}"
+iconFile="logo.png"
 displayName="${mod_name}"
 authors="${mod_authors}"
 displayURL="https://panda-s-workshop.github.io/common-ground/"
