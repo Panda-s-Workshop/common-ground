@@ -1,0 +1,11 @@
+{
+  "mod": "autumnity",
+  "mappings": {
+    "autumnity:maple_forest": [
+      "minecraft:forest"
+    ],
+    "autumnity:pumpkin_fields": [
+      "minecraft:plains"
+    ]
+  }
+}

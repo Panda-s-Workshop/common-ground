@@ -79,8 +79,9 @@ public final class Ground {
         presets.errors().forEach(e -> CommonGround.LOGGER.warn("Common Ground: {}", e));
         result.notes().forEach(n -> CommonGround.LOGGER.info("Common Ground: {}", n));
         skipped.forEach(s -> CommonGround.LOGGER.warn("Common Ground: {}, {}", GroundConfig.file().getFileName(), s));
+        long used = result.mapped().values().stream().map(MappingTable.Mapped::origin).filter(o -> o.startsWith("preset ")).distinct().count();
         CommonGround.LOGGER.info("Common Ground: {} biomes mapped from {} presets and {} config lines; they joined {} tags in all",
-                result.mapped().size(), presets.presets().size(), config.lines().size(), joined.values().stream().mapToInt(List::size).sum());
+                result.mapped().size(), used, config.lines().size(), joined.values().stream().mapToInt(List::size).sum());
         int repaired = Repair.repaired().size();
         if (repaired > 0) CommonGround.LOGGER.info("Common Ground: {} biomes write their spawn list as a bare value; biome modifiers may now add to them", repaired);
     }

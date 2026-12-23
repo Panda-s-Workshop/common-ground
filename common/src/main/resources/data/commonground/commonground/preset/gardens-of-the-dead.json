@@ -1,0 +1,11 @@
+{
+  "mod": "gardens_of_the_dead",
+  "mappings": {
+    "gardens_of_the_dead:soulblight_forest": [
+      "minecraft:soul_sand_valley"
+    ],
+    "gardens_of_the_dead:whistling_woods": [
+      "minecraft:crimson_forest"
+    ]
+  }
+}

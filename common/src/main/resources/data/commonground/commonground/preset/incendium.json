@@ -1,0 +1,29 @@
+{
+  "mod": "incendium",
+  "mappings": {
+    "incendium:ash_barrens": [
+      "minecraft:basalt_deltas"
+    ],
+    "incendium:infernal_dunes": [
+      "minecraft:nether_wastes"
+    ],
+    "incendium:inverted_forest": [
+      "minecraft:warped_forest"
+    ],
+    "incendium:quartz_flats": [
+      "minecraft:nether_wastes"
+    ],
+    "incendium:toxic_heap": [
+      "minecraft:nether_wastes"
+    ],
+    "incendium:volcanic_deltas": [
+      "minecraft:basalt_deltas"
+    ],
+    "incendium:weeping_valley": [
+      "minecraft:soul_sand_valley"
+    ],
+    "incendium:withered_forest": [
+      "minecraft:soul_sand_valley"
+    ]
+  }
+}

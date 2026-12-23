@@ -1,0 +1,213 @@
+{
+  "mod": "natures_spirit",
+  "mappings": {
+    "natures_spirit:alpine_clearings": [
+      "minecraft:meadow"
+    ],
+    "natures_spirit:alpine_highlands": [
+      "minecraft:meadow"
+    ],
+    "natures_spirit:alpine_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:arid_highlands": [
+      "minecraft:savanna_plateau"
+    ],
+    "natures_spirit:arid_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:arid_savanna": [
+      "minecraft:savanna"
+    ],
+    "natures_spirit:aspen_forest": [
+      "minecraft:birch_forest"
+    ],
+    "natures_spirit:autumnal_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:bamboo_wetlands": [
+      "minecraft:bamboo_jungle",
+      "minecraft:swamp"
+    ],
+    "natures_spirit:birch_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:blooming_dunes": [
+      "minecraft:desert"
+    ],
+    "natures_spirit:blooming_highlands": [
+      "minecraft:meadow"
+    ],
+    "natures_spirit:blooming_sugi_forest": [
+      "minecraft:cherry_grove"
+    ],
+    "natures_spirit:boreal_taiga": [
+      "minecraft:snowy_taiga"
+    ],
+    "natures_spirit:carnation_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "natures_spirit:cedar_thicket": [
+      "minecraft:forest"
+    ],
+    "natures_spirit:chaparral": [
+      "minecraft:savanna"
+    ],
+    "natures_spirit:cold_beach": [
+      "minecraft:snowy_beach"
+    ],
+    "natures_spirit:coniferous_covert": [
+      "minecraft:taiga"
+    ],
+    "natures_spirit:cypress_fields": [
+      "minecraft:plains"
+    ],
+    "natures_spirit:drylands": [
+      "minecraft:desert"
+    ],
+    "natures_spirit:dunes_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:dusty_slopes": [
+      "minecraft:savanna_plateau"
+    ],
+    "natures_spirit:fir_forest": [
+      "minecraft:taiga"
+    ],
+    "natures_spirit:floral_ridges": [
+      "minecraft:flower_forest"
+    ],
+    "natures_spirit:flowering_shrubland": [
+      "minecraft:plains"
+    ],
+    "natures_spirit:golden_wilds": [
+      "minecraft:forest"
+    ],
+    "natures_spirit:heather_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "natures_spirit:lavender_fields": [
+      "minecraft:sunflower_plains"
+    ],
+    "natures_spirit:lively_dunes": [
+      "minecraft:desert"
+    ],
+    "natures_spirit:lukewarm_beach": [
+      "minecraft:beach"
+    ],
+    "natures_spirit:lush_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:maple_woodlands": [
+      "minecraft:forest"
+    ],
+    "natures_spirit:marigold_meadows": [
+      "minecraft:sunflower_plains"
+    ],
+    "natures_spirit:marsh": [
+      "minecraft:swamp"
+    ],
+    "natures_spirit:oak_savanna": [
+      "minecraft:savanna"
+    ],
+    "natures_spirit:old_growth_dark_forest": [
+      "minecraft:dark_forest"
+    ],
+    "natures_spirit:pink_sandy_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:prairie": [
+      "minecraft:plains"
+    ],
+    "natures_spirit:prairie_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:red_beach": [
+      "minecraft:beach"
+    ],
+    "natures_spirit:red_peaks": [
+      "minecraft:stony_peaks"
+    ],
+    "natures_spirit:red_sandy_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:redwood_forest": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "natures_spirit:sandy_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:savanna_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:scorched_dunes": [
+      "minecraft:desert"
+    ],
+    "natures_spirit:shrubby_highlands": [
+      "minecraft:windswept_hills"
+    ],
+    "natures_spirit:shrubland": [
+      "minecraft:plains"
+    ],
+    "natures_spirit:sleeted_slopes": [
+      "minecraft:snowy_slopes"
+    ],
+    "natures_spirit:snowcapped_red_peaks": [
+      "minecraft:jagged_peaks"
+    ],
+    "natures_spirit:snowy_fir_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "natures_spirit:snowy_redwood_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "natures_spirit:sparse_tropical_woods": [
+      "minecraft:sparse_jungle"
+    ],
+    "natures_spirit:stratified_desert": [
+      "minecraft:desert"
+    ],
+    "natures_spirit:sugi_forest": [
+      "minecraft:forest"
+    ],
+    "natures_spirit:taiga_river": [
+      "minecraft:river"
+    ],
+    "natures_spirit:tropical_basin": [
+      "minecraft:mangrove_swamp"
+    ],
+    "natures_spirit:tropical_shores": [
+      "minecraft:beach"
+    ],
+    "natures_spirit:tropical_woods": [
+      "minecraft:jungle"
+    ],
+    "natures_spirit:tundra": [
+      "minecraft:snowy_plains"
+    ],
+    "natures_spirit:tundra_river": [
+      "minecraft:frozen_river"
+    ],
+    "natures_spirit:white_cliffs": [
+      "minecraft:stony_shore"
+    ],
+    "natures_spirit:windswept_sugi_forest": [
+      "minecraft:windswept_forest"
+    ],
+    "natures_spirit:wisteria_forest": [
+      "minecraft:flower_forest"
+    ],
+    "natures_spirit:wooded_drylands": [
+      "minecraft:savanna"
+    ],
+    "natures_spirit:woody_highlands": [
+      "minecraft:windswept_forest"
+    ],
+    "natures_spirit:xeric_plains": [
+      "minecraft:savanna"
+    ],
+    "natures_spirit:xeric_river": [
+      "minecraft:river"
+    ]
+  }
+}

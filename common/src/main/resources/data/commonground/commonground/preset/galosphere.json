@@ -1,0 +1,14 @@
+{
+  "mod": "galosphere",
+  "mappings": {
+    "galosphere:crystal_canyons": [
+      "minecraft:dripstone_caves"
+    ],
+    "galosphere:lichen_caves": [
+      "minecraft:lush_caves"
+    ],
+    "galosphere:pink_salt_caves": [
+      "minecraft:dripstone_caves"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mod": "endergetic",
+  "mappings": {
+    "endergetic:poise_forest": [
+      "minecraft:end_highlands"
+    ]
+  }
+}

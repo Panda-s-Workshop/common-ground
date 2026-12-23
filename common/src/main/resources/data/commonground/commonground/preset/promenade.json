@@ -1,0 +1,20 @@
+{
+  "mod": "promenade",
+  "mappings": {
+    "promenade:blush_sakura_grove": [
+      "minecraft:cherry_grove"
+    ],
+    "promenade:carnelian_treeway": [
+      "minecraft:forest"
+    ],
+    "promenade:cotton_sakura_grove": [
+      "minecraft:cherry_grove"
+    ],
+    "promenade:dark_amaranth_forest": [
+      "minecraft:crimson_forest"
+    ],
+    "promenade:glacarian_taiga": [
+      "minecraft:snowy_taiga"
+    ]
+  }
+}

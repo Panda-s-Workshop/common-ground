@@ -143,8 +143,9 @@ public final class MappingLines {
             # Common Ground: which biome counts as which for mob spawns.
             #
             # A biome mapped onto another keeps its own spawns and also spawns the other biome's mobs it lacks, at that
-            # biome's weights, so mob mods that only know vanilla biomes reach modded ones. A preset for Terralith is
-            # built in; lines here win over presets. /reload reads this file again.
+            # biome's weights, so mob mods that only know vanilla biomes reach modded ones. Presets for 27 biome mods
+            # are built in, Terralith and Biomes O' Plenty among them; a preset for a mod you don't have does nothing.
+            # Lines here win over presets. /reload reads this file again.
             #
             # Mapping lines (the first target wins a mob both targets have):
             #   terralith:moonlight_grove = minecraft:forest

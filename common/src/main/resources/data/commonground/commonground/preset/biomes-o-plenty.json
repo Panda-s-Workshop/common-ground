@@ -1,0 +1,213 @@
+{
+  "mod": "biomesoplenty",
+  "mappings": {
+    "biomesoplenty:auroral_garden": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomesoplenty:bayou": [
+      "minecraft:swamp"
+    ],
+    "biomesoplenty:bog": [
+      "minecraft:swamp",
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:cold_desert": [
+      "minecraft:snowy_plains"
+    ],
+    "biomesoplenty:coniferous_forest": [
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:crag": [
+      "minecraft:windswept_hills"
+    ],
+    "biomesoplenty:crystalline_chasm": [
+      "minecraft:nether_wastes"
+    ],
+    "biomesoplenty:dead_forest": [
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:dryland": [
+      "minecraft:savanna"
+    ],
+    "biomesoplenty:dune_beach": [
+      "minecraft:beach"
+    ],
+    "biomesoplenty:end_corruption": [
+      "minecraft:end_highlands"
+    ],
+    "biomesoplenty:end_flats": [
+      "minecraft:end_midlands"
+    ],
+    "biomesoplenty:end_reef": [
+      "minecraft:end_highlands"
+    ],
+    "biomesoplenty:end_wilds": [
+      "minecraft:end_highlands"
+    ],
+    "biomesoplenty:erupting_inferno": [
+      "minecraft:basalt_deltas"
+    ],
+    "biomesoplenty:field": [
+      "minecraft:plains"
+    ],
+    "biomesoplenty:fir_clearing": [
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:floodplain": [
+      "minecraft:swamp",
+      "minecraft:sparse_jungle"
+    ],
+    "biomesoplenty:forested_field": [
+      "minecraft:plains",
+      "minecraft:forest"
+    ],
+    "biomesoplenty:fungal_jungle": [
+      "minecraft:jungle"
+    ],
+    "biomesoplenty:glowing_grotto": [
+      "minecraft:lush_caves"
+    ],
+    "biomesoplenty:gravel_beach": [
+      "minecraft:beach"
+    ],
+    "biomesoplenty:highland": [
+      "minecraft:meadow"
+    ],
+    "biomesoplenty:hot_springs": [
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:jade_cliffs": [
+      "minecraft:windswept_forest"
+    ],
+    "biomesoplenty:lavender_field": [
+      "minecraft:sunflower_plains"
+    ],
+    "biomesoplenty:lush_desert": [
+      "minecraft:desert"
+    ],
+    "biomesoplenty:lush_savanna": [
+      "minecraft:savanna"
+    ],
+    "biomesoplenty:maple_woods": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:marsh": [
+      "minecraft:swamp"
+    ],
+    "biomesoplenty:mediterranean_forest": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:moor": [
+      "minecraft:swamp"
+    ],
+    "biomesoplenty:muskeg": [
+      "minecraft:swamp",
+      "minecraft:snowy_plains"
+    ],
+    "biomesoplenty:mystic_grove": [
+      "minecraft:flower_forest"
+    ],
+    "biomesoplenty:old_growth_dead_forest": [
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:old_growth_woodland": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:ominous_woods": [
+      "minecraft:dark_forest"
+    ],
+    "biomesoplenty:orchard": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:origin_valley": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:overgrown_greens": [
+      "minecraft:plains"
+    ],
+    "biomesoplenty:pasture": [
+      "minecraft:plains"
+    ],
+    "biomesoplenty:prairie": [
+      "minecraft:plains"
+    ],
+    "biomesoplenty:pumpkin_patch": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:rainforest": [
+      "minecraft:jungle"
+    ],
+    "biomesoplenty:redwood_forest": [
+      "minecraft:old_growth_pine_taiga"
+    ],
+    "biomesoplenty:rocky_rainforest": [
+      "minecraft:jungle"
+    ],
+    "biomesoplenty:rocky_shrubland": [
+      "minecraft:plains"
+    ],
+    "biomesoplenty:scrubland": [
+      "minecraft:savanna"
+    ],
+    "biomesoplenty:seasonal_forest": [
+      "minecraft:forest"
+    ],
+    "biomesoplenty:shrubland": [
+      "minecraft:plains"
+    ],
+    "biomesoplenty:snowblossom_grove": [
+      "minecraft:cherry_grove"
+    ],
+    "biomesoplenty:snowy_coniferous_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomesoplenty:snowy_fir_clearing": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomesoplenty:snowy_maple_woods": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomesoplenty:spider_nest": [
+      "minecraft:dripstone_caves"
+    ],
+    "biomesoplenty:subtropics": [
+      "minecraft:sparse_jungle"
+    ],
+    "biomesoplenty:tropics": [
+      "minecraft:sparse_jungle"
+    ],
+    "biomesoplenty:tundra": [
+      "minecraft:taiga"
+    ],
+    "biomesoplenty:undergrowth": [
+      "minecraft:crimson_forest"
+    ],
+    "biomesoplenty:visceral_heap": [
+      "minecraft:nether_wastes"
+    ],
+    "biomesoplenty:volcanic_plains": [
+      "minecraft:badlands"
+    ],
+    "biomesoplenty:volcano": [
+      "minecraft:stony_peaks"
+    ],
+    "biomesoplenty:wasteland": [
+      "minecraft:badlands"
+    ],
+    "biomesoplenty:wasteland_steppe": [
+      "minecraft:badlands"
+    ],
+    "biomesoplenty:wetland": [
+      "minecraft:swamp"
+    ],
+    "biomesoplenty:wintry_origin_valley": [
+      "minecraft:snowy_taiga"
+    ],
+    "biomesoplenty:withered_abyss": [
+      "minecraft:basalt_deltas"
+    ],
+    "biomesoplenty:woodland": [
+      "minecraft:forest"
+    ]
+  }
+}

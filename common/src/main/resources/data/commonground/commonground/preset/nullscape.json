@@ -1,0 +1,17 @@
+{
+  "mod": "nullscape",
+  "mappings": {
+    "nullscape:crystal_peaks": [
+      "minecraft:end_highlands"
+    ],
+    "nullscape:infestation": [
+      "minecraft:end_midlands"
+    ],
+    "nullscape:shadowlands": [
+      "minecraft:end_highlands"
+    ],
+    "nullscape:void_barrens": [
+      "minecraft:end_barrens"
+    ]
+  }
+}

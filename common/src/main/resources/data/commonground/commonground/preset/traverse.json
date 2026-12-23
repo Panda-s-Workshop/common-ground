@@ -1,0 +1,26 @@
+{
+  "mod": "traverse",
+  "mappings": {
+    "traverse:autumnal_woods": [
+      "minecraft:forest"
+    ],
+    "traverse:coniferous_forest": [
+      "minecraft:taiga"
+    ],
+    "traverse:desert_shrubland": [
+      "minecraft:desert"
+    ],
+    "traverse:flatlands": [
+      "minecraft:plains"
+    ],
+    "traverse:lush_swamp": [
+      "minecraft:swamp"
+    ],
+    "traverse:snowy_coniferous_forest": [
+      "minecraft:snowy_taiga"
+    ],
+    "traverse:woodlands": [
+      "minecraft:forest"
+    ]
+  }
+}

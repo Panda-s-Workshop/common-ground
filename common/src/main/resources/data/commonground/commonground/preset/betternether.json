@@ -1,0 +1,74 @@
+{
+  "mod": "betternether",
+  "mappings": {
+    "betternether:bone_reef": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:crimson_glowing_woods": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:crimson_pinewood": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:flooded_deltas": [
+      "minecraft:basalt_deltas"
+    ],
+    "betternether:gloomwood": [
+      "minecraft:warped_forest"
+    ],
+    "betternether:gravel_desert": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:magma_land": [
+      "minecraft:basalt_deltas"
+    ],
+    "betternether:nether_grasslands": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:nether_jungle": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:nether_mushroom_forest": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:nether_mushroom_forest_edge": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:nether_swampland": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:nether_swampland_terraces": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:old_fungiwoods": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:old_swampland": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:old_warped_woods": [
+      "minecraft:warped_forest"
+    ],
+    "betternether:poor_nether_grasslands": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:soul_plain": [
+      "minecraft:soul_sand_valley"
+    ],
+    "betternether:sulfuric_bone_reef": [
+      "minecraft:nether_wastes"
+    ],
+    "betternether:upside_down_forest": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:upside_down_forest_cleared": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:wart_forest": [
+      "minecraft:crimson_forest"
+    ],
+    "betternether:wart_forest_edge": [
+      "minecraft:crimson_forest"
+    ]
+  }
+}
